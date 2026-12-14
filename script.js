@@ -1,8 +1,8 @@
 // ===== Course data =====
 const COURSES = [
   { title: "Web Development", cat: "dev", icon: "bi-code-slash", color: "primary", weeks: 12, fee: 25000, desc: "HTML, CSS, JavaScript and Bootstrap: build responsive websites." },
-  { title: "React Front-End", cat: "dev", icon: "bi-filetype-jsx", color: "info", weeks: 10, fee: 30000, desc: "Components, hooks and APIs: build modern web apps." },
-  { title: "Node.js Back-End", cat: "dev", icon: "bi-hdd-stack", color: "success", weeks: 10, fee: 30000, desc: "Express, REST APIs and databases." },
+  { title: "JavaScript Essentials", cat: "dev", icon: "bi-filetype-js", color: "info", weeks: 8, fee: 22000, desc: "DOM, events, forms and APIs: make websites interactive." },
+  { title: "Tailwind CSS", cat: "dev", icon: "bi-wind", color: "success", weeks: 6, fee: 18000, desc: "Build modern, responsive layouts fast with utility classes." },
   { title: "Graphic Design (Canva)", cat: "design", icon: "bi-palette", color: "danger", weeks: 6, fee: 15000, desc: "Social media posts, logos and brand kits." },
   { title: "UI/UX Basics", cat: "design", icon: "bi-phone", color: "warning", weeks: 8, fee: 20000, desc: "Wireframes, prototypes and user research." },
   { title: "Digital Marketing", cat: "marketing", icon: "bi-megaphone", color: "secondary", weeks: 8, fee: 18000, desc: "Meta ads, SEO and content strategy." },
